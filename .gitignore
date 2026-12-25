@@ -1,0 +1,9 @@
+# too big for git: the films sit next to this folder, not in it
+*.mp4
+*.wav
+originals/
+parts/
+.venv/
+node_modules/
+__pycache__/
+.DS_Store

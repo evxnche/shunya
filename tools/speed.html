@@ -1,0 +1,4 @@
+<!doctype html><script type=module>
+import {makeCloud} from '../src/cloud.js'; const c=makeCloud(),P=[]; for(let i=0;i<22;i++) P.push([-1.5+(i%11)*.3,.55+.25*Math.sin(i*2.1),.1*Math.cos(i),.34]);
+const R={}; for(const [a,b] of [[96,54],[160,90],[240,135]]){ const t=performance.now(); for(let k=0;k<3;k++) c({cols:a,rows:b,t:k,puffs:P,flashes:[{p:[0,.5,0],i:2,c:[1,.2,.6]}]}); R[a]=Math.round((performance.now()-t)/3); } window.out=R;
+</script>
