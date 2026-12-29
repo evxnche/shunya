@@ -1,4 +1,4 @@
-# too big for git: the films sit next to this folder, not in it
+# too big for git: the films sit in this folder but stay on this computer
 *.mp4
 *.wav
 originals/

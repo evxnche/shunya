@@ -4,7 +4,7 @@ A one-minute film about what India made, told as a countdown on its own digits: 
 
 - `shunya.mp4`: the film. 60 s, 1920 × 1080, 30 fps, with sound. The master is 151,266,136 bytes, SHA-256 `bccbc937c199949448254dde5dabd411de7e816979034b3f417d85efde371e3a`.
 - `shunya-35mb.mp4`: the same film at the same size and frame rate, compressed harder.
-- Both films are too big for git. On EZ they sit one folder up, in `D:\work\sw\files\videos`. A new render lands in this folder.
+- Both films are too big for git, so they are only on EZ, in this folder, and on this project's GitHub releases page. A new render of `shunya.mp4` replaces the one here.
 - `CREDITS.md`: every artwork, and where each fact comes from.
 
 ## How it is built
